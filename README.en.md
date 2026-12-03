@@ -1,6 +1,8 @@
 # Paper Notebook
 
-Turn lecture notes, book pages and questions into illustrated study notes with AI. Read explanations alongside formulas, diagrams and worked examples, then mark passages, annotate figures and save questions.
+**Turn learning materials into interactive, annotated study notebooks.**
+
+Paper Notebook helps AI organize lecture notes, book pages, formulas and questions into coherent lessons. Explanations, derivations, diagrams and worked examples sit alongside interactive parameter experiments and code walkthroughs. Keep annotations, bookmarks, questions and exercise answers in a portable HTML notebook, or export the relevant context for further explanation.
 
 [Try the reader](https://burntroses.github.io/paper-notebook/#read) · [Create a notebook](https://burntroses.github.io/paper-notebook/#create) · [Watch the demo](https://burntroses.github.io/paper-notebook/#film) · [中文](README.md)
 
@@ -24,6 +26,8 @@ The live reader includes examples in machine learning, compound interest, statis
 2. Send it with your lecture notes, PDFs, images or questions to an AI tool that can run code and create files.
 3. Describe your learning goals and prior knowledge, then open the generated HTML to read and annotate it.
 
+If your AI cannot read links, [download the upload ZIP](https://burntroses.github.io/paper-notebook/downloads/paper-notebook-upload.zip) and attach it to the same conversation. If the browser extracts the outer archive, upload the inner `paper-notebook-conversation.zip`. See [AI instructions](https://burntroses.github.io/paper-notebook/for-ai.md).
+
 You can also send:
 
 ```text
@@ -36,8 +40,7 @@ Import an existing notebook to keep working on it. Downloaded copies include you
 
 [User guide](docs/first-use.md) · [Notebook creation instructions](skills/paper-notebook/SKILL.md) · [Content components](docs/components.md) · [Files and export](docs/delivery.md)
 
-<details>
-<summary>Local development and CLI</summary>
+## Local development and CLI
 
 Requires Node.js 20.19+ and pnpm 10.
 
@@ -59,8 +62,6 @@ pnpm test
 ```
 
 [Content contract](docs/content-contract.md) · [Deployment](docs/hosting.md)
-
-</details>
 
 ## License
 
