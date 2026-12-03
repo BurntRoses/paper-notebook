@@ -1,12 +1,14 @@
 # 纸间 · Paper Notebook
 
-用 AI 将讲义、书页和题目整理成图文学习笔记。公式、图解和例题配合讲解，阅读时可圈画重点、批注图片、记录疑问。
+**把学习材料变成可以阅读、操作和持续批注的图文笔记。**
+
+纸间将讲义、书页、公式和题目交给 AI 组织为连贯的学习笔记。概念讲解、推导、图解与例题共同构成正文；参数实验、代码演示和页内练习帮助理解过程。阅读中的批注、书签、疑问和作答可以随 HTML 一起保存，也可以导出给 AI 继续答疑。
 
 [在线试读](https://burntroses.github.io/paper-notebook/#read) · [制作笔记](https://burntroses.github.io/paper-notebook/#create) · [功能演示](https://burntroses.github.io/paper-notebook/#film) · [English](README.en.md)
 
 ![图文笔记中的参数计算、预测曲线和页边批注](public/promo/paper-landscape-3.jpg?v=3.19)
 
-## 主要功能
+## 特色功能
 
 - **图文讲解**：按章节组织概念、公式、推导、图表和例题，配合重点标记与页边提示。
 - **页内交互**：调整参数查看曲线、残差与右栏指标，逐步查看代码执行行与变量变化。
@@ -38,8 +40,7 @@
 
 [使用说明](docs/first-use.md) · [笔记制作规范](skills/paper-notebook/SKILL.md) · [内容组件](docs/components.md) · [文件与导出](docs/delivery.md)
 
-<details>
-<summary>本地开发与命令行</summary>
+## 本地开发与命令行
 
 需要 Node.js 20.19+ 和 pnpm 10。
 
@@ -61,8 +62,6 @@ pnpm test
 ```
 
 [数据协议](docs/content-contract.md) · [部署说明](docs/hosting.md)
-
-</details>
 
 ## 许可
 
